@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f6f1e8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1a16" media="(prefers-color-scheme: dark)">
+  <title>圣诞音乐盒</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+  <main class="stage">
+    <button type="button" class="arrow prev" id="prev" aria-label="向左">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+        stroke-linejoin="round" aria-hidden="true">
+        <path d="M14.5 5.5 8 12l6.5 6.5" />
+      </svg>
+    </button>
+
+    <button type="button" class="box" id="toggle" aria-label="播放音乐" aria-pressed="false">
+      <span class="view" data-view="front">
+        <span class="live" data-src="assets/front.svg" aria-hidden="true"></span>
+      </span>
+      <span class="view" data-view="right" hidden>
+        <span class="live" data-src="assets/right.svg" aria-hidden="true"></span>
+      </span>
+      <span class="view" data-view="left" hidden>
+        <span class="live" data-src="assets/left.svg" aria-hidden="true"></span>
+      </span>
+    </button>
+
+    <button type="button" class="arrow next" id="next" aria-label="向右">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+        stroke-linejoin="round" aria-hidden="true">
+        <path d="M9.5 5.5 16 12l-6.5 6.5" />
+      </svg>
+    </button>
+  </main>
+
+  <audio id="audio" loop preload="auto" src="assets/audio.mp3"></audio>
+</body>
+
+</html>
